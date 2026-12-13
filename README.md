@@ -1,4 +1,8 @@
-<img src="./assets/hero.svg" alt="Rajgire Akhil Reddy. I build AI that has to show its sources." width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img src="./assets/hero-light.svg" alt="Rajgire Akhil Reddy. I build AI that has to show its sources." width="100%">
+</picture>
 
 <p>
   <a href="https://portfolio-eight-lyart-rntiilby1y.vercel.app">Portfolio</a> &nbsp;&nbsp;
@@ -8,7 +12,11 @@
 
 <br>
 
-<img src="./assets/work.svg" alt="Selected work: ZeroGuess, Prove It, Liver Buddy and DocuSense, with their results." width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/work-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/work-light.svg">
+  <img src="./assets/work-light.svg" alt="Selected work: ZeroGuess, Prove It, Liver Buddy and DocuSense, with their results." width="100%">
+</picture>
 
 | Project | Open it |
 |:--|:--|
@@ -21,7 +29,11 @@ Two more hackathon results: 2nd overall at Hack-A-Sol 4.0 with [LUMEN](https://g
 
 <br>
 
-<img src="./assets/papers.svg" alt="Papers: floor plan generation (MMCITRE 2025), multi-agent RL for traffic control (NCA 2026), CausalLine (in progress)." width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/papers-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/papers-light.svg">
+  <img src="./assets/papers-light.svg" alt="Papers: floor plan generation (MMCITRE 2025), multi-agent RL for traffic control (NCA 2026), CausalLine (in progress)." width="100%">
+</picture>
 
 | Paper | Read it |
 |:--|:--|
