@@ -1,54 +1,55 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img src="./assets/hero-light.svg" alt="Rajgire Akhil Reddy. I build AI that has to show its sources." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+  <img alt="Rajgire Akhil Reddy: I build AI systems that show their evidence." src="./assets/header-dark.svg" width="100%">
 </picture>
 
-<p>
-  <a href="https://portfolio-eight-lyart-rntiilby1y.vercel.app">Portfolio</a> &nbsp;&nbsp;
-  <a href="https://linkedin.com/in/r-akhil-reddy-728890319">LinkedIn</a> &nbsp;&nbsp;
-  <a href="mailto:r.akhilreddy007@gmail.com">r.akhilreddy007@gmail.com</a>
+<p align="center">
+  <a href="https://portfolio-eight-lyart-rntiilby1y.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/r-akhil-reddy-728890319"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:r.akhilreddy007@gmail.com"><img src="https://img.shields.io/badge/Email-r.akhilreddy007%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<br>
+I'm a 3rd-year Data Science & AI student at IIIT Naya Raipur. I like building AI that can be checked: answers that cite their source or refuse to answer, agents that have to reproduce a bug before anyone believes it, and models compared against real baselines with confidence intervals.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/work-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/work-light.svg">
-  <img src="./assets/work-light.svg" alt="Selected work: ZeroGuess, Prove It, Liver Buddy and DocuSense, with their results." width="100%">
-</picture>
+**Open to AI Engineer, ML Engineer and Forward Deployed Engineer internships.**
 
-| Project | Open it |
-|:--|:--|
-| ZeroGuess | [live app](https://zeroguess-production.up.railway.app/) &nbsp; [demo video](https://drive.google.com/file/d/1cTMxMfCiDXX6Jdb44rEvyx9vmzfnlZAr/view) &nbsp; [code](https://github.com/Siddharthpandey20/ZeroGuessing) |
-| Prove It | [code](https://github.com/akhilll0305/team-pikachu-switch-ai) |
-| Liver Buddy | [code](https://github.com/akhilll0305/liverbuddy) |
-| DocuSense | [live app](https://akhilll0305--docusense-web.modal.run/static/index.html) &nbsp; [code](https://github.com/akhilll0305/DocuSense) |
+## Featured work
 
-Two more hackathon results: 2nd overall at Hack-A-Sol 4.0 with [LUMEN](https://github.com/akhilll0305/LUMEN-FINAL-PROJECT), an AI finance assistant, and 2nd runner-up at APIhub.digital with [StudyAI](https://github.com/akhilll0305/Study_AI_Complete_Project).
+| Project | What it does | Results |
+|:--|:--|:--|
+| **[ZeroGuess](https://github.com/Siddharthpandey20/ZeroGuessing)**<br><sub>🥇 1st in Track, Hack-A-Sol 5.0 · [Live](https://zeroguess-production.up.railway.app/) · [Demo](https://drive.google.com/file/d/1cTMxMfCiDXX6Jdb44rEvyx9vmzfnlZAr/view)</sub> | Q&A over insurance policies where every answer sentence has to be backed by the source PDF, or the system says it can't answer. | **95.7%** correct on 127 questions · **+5.3 pts** over a GPT-6 Luna baseline · 175 tests |
+| **[Prove It](https://github.com/akhilll0305/team-pikachu-switch-ai)**<br><sub>🏆 Top 20 of 702 submissions, Flip the Switch hackathon</sub> | A Claude Code agent and a Codex agent argue over AI-written bug reports and reproduce each one in a Docker sandbox before a maintainer reads it. | **2 real CVEs** reproduced, 2 false reports rejected · 18/18 consistent runs · verdict in **< 2.2 min** |
+| **[Liver Buddy](https://github.com/akhilll0305/liverbuddy)**<br><sub>Clinical AI copilot</sub> | Tool-using agent for fatty liver disease. The LLM picks tools and explains; numbers come from formulas, an XGBoost model and NIH data. | Risk model **AUROC 0.839** (beats the Fatty Liver Index) · RAG hit@3 **93.8%** · **0** invented citations |
+| **[DocuSense](https://github.com/akhilll0305/DocuSense)**<br><sub>[Live](https://akhilll0305--docusense-web.modal.run/static/index.html)</sub> | Research-paper RAG where every component had to pass a significance test to stay in. | MRR **+51%** on QASPER · fine-tuned embedder at **26 ms** vs 2.2 s · memory **758 → 326 MB** |
 
-<br>
+## Research
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/papers-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/papers-light.svg">
-  <img src="./assets/papers-light.svg" alt="Papers: floor plan generation (MMCITRE 2025), multi-agent RL for traffic control (NCA 2026), CausalLine (in progress)." width="100%">
-</picture>
+- **CausalLine: Selective Recovery for Compromised Multi-Agent LLM Systems** (in progress) · [code](https://github.com/Siddharthpandey20/CausalLine)<br>
+  After an attack on a multi-agent system, recompute only the work the attacker actually influenced. Keeps 17–69 pts more clean work than taint-based recovery, with 0 unsafe recoveries.
+- **Hierarchical Multi-Agent RL for Secure Traffic Signal Control** · NCA 2026 workshop, Ortigia, Italy (presenter) · [paper](https://drive.google.com/file/d/1cO9z-j1rhokejBUGULMukMO7uQNwbwt7/view) · [code](https://github.com/akhilll0305/RL-Based-Multi-Agent-Traffic-control-system)<br>
+  DDQN agents with supervisors cut time per car 4.6% vs Webster timing (p < 0.001); an LSTM defence cut false alarms from 13% to 0.1%.
+- **2D Floor Plan Generation via Constraint Satisfaction Problem Modeling** · MMCITRE 2025 (presenter) · [paper](https://drive.google.com/file/d/1xSFQdHA4XFp2WJAJbjszyDuddDg73rrP/view) · [code](https://github.com/akhilll0305/2D-Floor-Plan-Generation-Via-Constraint-Satisfaction-Problem-Modeling)<br>
+  CP-SAT layout solver: 100% hard-constraint satisfaction, 85.8% space use, solved in under 8 s with no training data.
 
-| Paper | Read it |
-|:--|:--|
-| 2D floor plan generation via constraint satisfaction | [paper](https://drive.google.com/file/d/1xSFQdHA4XFp2WJAJbjszyDuddDg73rrP/view) &nbsp; [code](https://github.com/akhilll0305/2D-Floor-Plan-Generation-Via-Constraint-Satisfaction-Problem-Modeling) |
-| Hierarchical multi-agent RL for secure traffic control | [paper](https://drive.google.com/file/d/1cO9z-j1rhokejBUGULMukMO7uQNwbwt7/view) &nbsp; [code](https://github.com/akhilll0305/RL-Based-Multi-Agent-Traffic-control-system) |
-| CausalLine | [code](https://github.com/Siddharthpandey20/CausalLine) |
+## Hackathons
 
-<br>
+- 🥇 **1st in AI/ML Track**, Hack-A-Sol 5.0 · ZeroGuess
+- 🏆 **Top 20 of 702 submissions**, Flip the Switch (WeMakeDevs × Switch) · Prove It
+- 🥈 **Overall 2nd**, Hack-A-Sol 4.0 · [LUMEN](https://github.com/akhilll0305/LUMEN-FINAL-PROJECT), an AI finance assistant
+- 🥉 **2nd Runner-Up**, APIhub.digital Hackathon · [StudyAI](https://github.com/akhilll0305/Study_AI_Complete_Project)
 
-### What I work with
+## Tools I use
 
-For LLM work I build hybrid retrieval (BM25 plus vectors, with reranking), tool-calling agents, MCP servers and evaluation suites, using Ollama, Gemini, Claude Code and Codex.
-For ML I use PyTorch, scikit-learn and XGBoost, plus deep RL and embedding fine-tuning.
-To ship, I use Python, TypeScript, FastAPI, PostgreSQL with pgvector, Qdrant, Docker, GitHub Actions, Modal and Railway.
+**LLM & agents:** RAG (hybrid BM25 + vector, reranking) · tool-calling agents · MCP · LLM evals · Ollama · Gemini · Claude Code · Codex<br>
+**ML:** PyTorch · scikit-learn · XGBoost · deep RL (DDQN) · embedding fine-tuning · ONNX Runtime<br>
+**Shipping:** Python · TypeScript · FastAPI · PostgreSQL + pgvector · Qdrant · Docker · GitHub Actions · Modal · Railway · React
 
-### Right now
+## Now
 
-I'm writing up CausalLine as a paper, and building Axon, a debugger that shows why an agent made each decision instead of only listing the calls it made.
+- Writing up **CausalLine** as a paper
+- Building **Axon**, a debugger that shows *why* an agent made each decision, not just what it called
+
+---
+
+<sub>Banner: a model's answer with each claim checked against a source, which is the idea behind most of what I build.</sub>
