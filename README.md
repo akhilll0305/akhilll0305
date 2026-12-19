@@ -5,7 +5,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://portfolio-eight-lyart-rntiilby1y.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://portfolio-iota-gilt-dgyou1ade1.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://linkedin.com/in/r-akhil-reddy-728890319"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:r.akhilreddy007@gmail.com"><img src="https://img.shields.io/badge/Email-r.akhilreddy007%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
