@@ -18,14 +18,14 @@ I'm a 3rd-year Data Science & AI student at IIIT Naya Raipur. I like building AI
 
 | Project | What it does | Results |
 |:--|:--|:--|
-| **[ZeroGuess](https://github.com/Siddharthpandey20/ZeroGuessing)**<br><sub>🥇 1st in Track, Hack-A-Sol 5.0 · [Live](https://zeroguess-production.up.railway.app/) · [Demo](https://drive.google.com/file/d/1cTMxMfCiDXX6Jdb44rEvyx9vmzfnlZAr/view)</sub> | Q&A over insurance policies where every answer sentence has to be backed by the source PDF, or the system says it can't answer. | **95.7%** correct on 127 questions · **+5.3 pts** over a GPT-6 Luna baseline · 175 tests |
+| **[ZeroGuess](https://github.com/akhilll0305/ZeroGuess.git)**<br><sub>🥇 1st in Track, Hack-A-Sol 5.0 · [Live](https://zeroguess-production.up.railway.app/) · [Demo](https://drive.google.com/file/d/1cTMxMfCiDXX6Jdb44rEvyx9vmzfnlZAr/view)</sub> | Q&A over insurance policies where every answer sentence has to be backed by the source PDF, or the system says it can't answer. | **95.7%** correct on 127 questions · **+5.3 pts** over a GPT-6 Luna baseline · 175 tests |
 | **[Prove It](https://github.com/akhilll0305/team-pikachu-switch-ai)**<br><sub>🏆 Top 20 of 702 submissions, Flip the Switch hackathon</sub> | A Claude Code agent and a Codex agent argue over AI-written bug reports and reproduce each one in a Docker sandbox before a maintainer reads it. | **2 real CVEs** reproduced, 2 false reports rejected · 18/18 consistent runs · verdict in **< 2.2 min** |
 | **[Liver Buddy](https://github.com/akhilll0305/liverbuddy)**<br><sub>Clinical AI copilot</sub> | Tool-using agent for fatty liver disease. The LLM picks tools and explains; numbers come from formulas, an XGBoost model and NIH data. | Risk model **AUROC 0.839** (beats the Fatty Liver Index) · RAG hit@3 **93.8%** · **0** invented citations |
 | **[DocuSense](https://github.com/akhilll0305/DocuSense)**<br><sub>[Live](https://akhilll0305--docusense-web.modal.run/static/index.html)</sub> | Research-paper RAG where every component had to pass a significance test to stay in. | MRR **+51%** on QASPER · fine-tuned embedder at **26 ms** vs 2.2 s · memory **758 → 326 MB** |
 
 ## Research
 
-- **CausalLine: Selective Recovery for Compromised Multi-Agent LLM Systems** (in progress) · [code](https://github.com/Siddharthpandey20/CausalLine)<br>
+- **CausalLine: Selective Recovery for Compromised Multi-Agent LLM Systems** (in progress) · [code](https://github.com/akhilll0305/Causal-Line.git)<br>
   After an attack on a multi-agent system, recompute only the work the attacker actually influenced. Keeps 17–69 pts more clean work than taint-based recovery, with 0 unsafe recoveries.
 - **Hierarchical Multi-Agent RL for Secure Traffic Signal Control** · NCA 2026 workshop, Ortigia, Italy (presenter) · [paper](https://drive.google.com/file/d/1cO9z-j1rhokejBUGULMukMO7uQNwbwt7/view) · [code](https://github.com/akhilll0305/RL-Based-Multi-Agent-Traffic-control-system)<br>
   DDQN agents with supervisors cut time per car 4.6% vs Webster timing (p < 0.001); an LSTM defence cut false alarms from 13% to 0.1%.
